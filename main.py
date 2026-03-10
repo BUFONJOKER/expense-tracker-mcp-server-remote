@@ -2,12 +2,15 @@ from fastmcp import FastMCP
 import os
 import sqlite3
 import json
+import tempfile
 
 mcp = FastMCP(name='Expense Tracker MCP Server')
 
 # This ensures the DB is always created in the same folder as main.py
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DB_PATH = os.path.join(BASE_DIR, "expenses.db")
+
+# This puts the DB in a place the OS usually allows writing
+DB_PATH = os.path.join(tempfile.gettempdir(), "expenses.db")
 
 CATEGORIES_JSON_PATH = os.path.join(BASE_DIR, "categories.json")
 

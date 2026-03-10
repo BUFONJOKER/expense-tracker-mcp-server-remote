@@ -88,6 +88,12 @@ python main.py
 
 On startup, the server automatically creates the `expenses` table (if missing).
 
+## Hosted MCP Endpoint 🌐
+
+This MCP server is hosted at:
+
+https://expensetrackerappmcp.fastmcp.app/mcp
+
 ## Tool Input Tips ✅
 
 ### Date Format
